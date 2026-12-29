@@ -24,6 +24,6 @@ We developed a way for wearable devices to adapt a shared model to each person�
 
 [PyTorch implementation](https://github.com/bafatah/ProLoRA) · [Model architecture](https://github.com/bafatah/ProLoRA/blob/main/prolora/model.py)
 
-### [FedQR: Communication-Efficient Federated Learning via QR Factorization](https://doi.org/10.1007/978-981-96-6951-6_30)
+### [FedQR: Communication-Efficient Federated Learning via QR Factorization](https://doi.org/10.1007/978-981-96-6951-6_30) · ICONIP 2024 · First author
 
 In our non-IID MNIST experiment (α = 0.1), FedQR reached 97% accuracy in **36 communication rounds**, compared with about 100 for SCAFFOLD.
