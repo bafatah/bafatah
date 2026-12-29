@@ -2,9 +2,19 @@
 
 **AI Research Engineer** · [LinkedIn](https://www.linkedin.com/in/abdoul-fatakhou-ba-phd-7907a7124/) · [ResearchGate](https://www.researchgate.net/profile/Abdoul-Ba-4)
 
-## Applied AI and machine learning
-
 I build and deploy machine learning systems for real-time decision support. My research focuses on language models and efficient federated learning.
+
+## [GitPlant](https://github.com/bafatah/GitPlant) · Flagship applied AI project
+
+[**Try the interactive demo**](https://bafatah.github.io/GitPlant/) · [Explore the code](https://github.com/bafatah/GitPlant/tree/main/src) · [Review the experiments](https://github.com/bafatah/GitPlant/blob/main/docs/design.md#policy-comparison)
+
+I built GitPlant to show how an industrial AI agent decides when to act, hold steady or ask for review. It forecasts SO₂, retrieves similar cases and records why it accepted or rejected each option.
+
+On **200 held-out synthetic episodes**, the 10-minute forecast achieved a mean absolute error of **3.31 mg/m³**, compared with **8.38 mg/m³** for a baseline that repeats the latest reading.
+
+In the demo, choose **Narrow safety margin** and switch between **Guarded** and **Nominal** to see how uncertainty changes the decision.
+
+## Machine learning in production
 
 - **Time-series forecasting.** Power plant operators use my forecasts every day to anticipate changes in emissions. I built the real-time service with Python, FastAPI and MySQL.
 - **Model reliability.** I automated model validation and rollback. When a sensor fails, the service pauses forecasts and excludes faulty readings from retraining.
