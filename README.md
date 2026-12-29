@@ -1,0 +1,24 @@
+# Abdoul Fatakhou Ba, PhD
+
+**AI Research Engineer** · [LinkedIn](https://www.linkedin.com/in/abdoul-fatakhou-ba-phd-7907a7124/) · [ResearchGate](https://www.researchgate.net/profile/Abdoul-Ba-4)
+
+## Machine learning in production
+
+I built and deployed a **real-time forecasting service** with Python, FastAPI and MySQL. Power plant operators use it daily to anticipate changes in sulphur dioxide (SO₂) levels and absorber pH.
+
+I automated model validation and rollback. When a sensor fails, the service pauses forecasts and excludes faulty readings from bias correction and retraining.
+
+My **AI agents** help operators investigate emissions alerts and distinguish sensor faults from changes in plant conditions.
+
+## Selected research
+
+### [Case-Based Prompt Learning for SO₂ Pump Scheduling](https://doi.org/10.1007/978-3-032-33865-5_16) · ICCBR 2026
+
+I led the development of a pump scheduler that uses past operating cases to guide a language model. In offline tests, it matched **98.6% of expert decisions**, compared with **80.8%** for a fixed-rule controller.
+
+[Research code](https://github.com/bafatah/CBPL-code-paper) · [Decision rules](https://github.com/bafatah/CBPL-code-paper/blob/8afe339d0f6c1b018af1ac645c0c144bec416896/rules.py#L72-L94) · [Rule tests](https://github.com/bafatah/CBPL-code-paper/blob/8afe339d0f6c1b018af1ac645c0c144bec416896/tests/test_rules.py#L33-L49)
+
+### Federated learning
+
+- [FedQR](https://doi.org/10.1007/978-981-96-6951-6_30) reached 97% accuracy on MNIST in **36 communication rounds**, compared with 100 for SCAFFOLD.
+- [ProLoRA](https://doi.org/10.1109/MSN63567.2024.00144) uses low-rank adaptation to personalize human activity recognition models for devices with limited computing power.
