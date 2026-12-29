@@ -18,7 +18,12 @@ I led the development of a pump scheduler that uses past operating cases to guid
 
 [Research code](https://github.com/bafatah/CBPL-code-paper) · [Decision rules](https://github.com/bafatah/CBPL-code-paper/blob/8afe339d0f6c1b018af1ac645c0c144bec416896/rules.py#L72-L94) · [Rule tests](https://github.com/bafatah/CBPL-code-paper/blob/8afe339d0f6c1b018af1ac645c0c144bec416896/tests/test_rules.py#L33-L49)
 
-### Federated learning
+### [ProLoRA for Human Activity Recognition](https://doi.org/10.1109/MSN63567.2024.00144) · IEEE MSN 2024 · First author
 
-- [FedQR](https://doi.org/10.1007/978-981-96-6951-6_30) reached 97% accuracy on MNIST in **36 communication rounds**, compared with 100 for SCAFFOLD.
-- [ProLoRA](https://doi.org/10.1109/MSN63567.2024.00144) uses low-rank adaptation to personalize human activity recognition models for devices with limited computing power.
+We developed a way for wearable devices to adapt a shared model to each person’s movements. On HAR, our rank-two adapters use **9,484 trainable parameters** across three classifier layers while keeping 2.23 million classifier weights frozen.
+
+[PyTorch implementation](https://github.com/bafatah/ProLoRA) · [Model architecture](https://github.com/bafatah/ProLoRA/blob/main/prolora/model.py)
+
+### [FedQR](https://doi.org/10.1007/978-981-96-6951-6_30)
+
+FedQR reached 97% accuracy on MNIST in **36 communication rounds**, compared with 100 for SCAFFOLD.
