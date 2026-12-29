@@ -2,13 +2,14 @@
 
 **AI Research Engineer** · [LinkedIn](https://www.linkedin.com/in/abdoul-fatakhou-ba-phd-7907a7124/) · [ResearchGate](https://www.researchgate.net/profile/Abdoul-Ba-4)
 
-## Machine learning in production
+## Applied AI and machine learning
 
-I built and deployed a **real-time forecasting service** with Python, FastAPI and MySQL. Power plant operators use it daily to anticipate changes in sulphur dioxide (SO₂) levels and absorber pH.
+I build and deploy machine learning systems for real-time decision support. My research focuses on language models and efficient federated learning.
 
-I automated model validation and rollback. When a sensor fails, the service pauses forecasts and excludes faulty readings from bias correction and retraining.
-
-My **AI agents** help operators investigate emissions alerts and distinguish sensor faults from changes in plant conditions.
+- **Time-series forecasting.** Power plant operators use my forecasts every day to anticipate changes in emissions. I built the real-time service with Python, FastAPI and MySQL.
+- **Model reliability.** I automated model validation and rollback. When a sensor fails, the service pauses forecasts and excludes faulty readings from retraining.
+- **AI agents.** I built agents that use diagnostic tools to help operators distinguish sensor faults from real changes in operating conditions.
+- **Computer vision.** My [OpenCV demo](https://github.com/bafatah/Crack-OpenCV) identifies cracks in road images and measures the area they cover.
 
 ## Selected research
 
