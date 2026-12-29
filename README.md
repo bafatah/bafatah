@@ -9,7 +9,6 @@ I build and deploy machine learning systems for real-time decision support. My r
 - **Time-series forecasting.** Power plant operators use my forecasts every day to anticipate changes in emissions. I built the real-time service with Python, FastAPI and MySQL.
 - **Model reliability.** I automated model validation and rollback. When a sensor fails, the service pauses forecasts and excludes faulty readings from retraining.
 - **AI agents.** I built agents that use diagnostic tools to help operators distinguish sensor faults from real changes in operating conditions.
-- **Computer vision.** My [OpenCV demo](https://github.com/bafatah/Crack-OpenCV) identifies cracks in road images and measures the area they cover.
 
 ## Selected research
 
